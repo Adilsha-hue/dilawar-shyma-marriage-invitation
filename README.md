@@ -8,8 +8,8 @@ After opening, the card is centered with an **Add to calendar** download, a **Di
 
 Run `python -m http.server 8765` in this directory and open `http://localhost:8765/`.
 
-## Publish
+## Live invitation
 
-Upload `index.html`, `styles.css`, `script.js`, and `favicon.svg` to a GitHub repository and enable GitHub Pages for the repository root. No build step is required. Google Fonts require an internet connection; serif fallbacks are included.
+Share **https://dilawar-shaima.pages.dev/**. Cloudflare Pages deploys this static site from the repository's `main` branch automatically; no build step is required. Google Fonts require an internet connection; serif fallbacks are included.
 
-The public site is already published through GitHub Pages. Future changes pushed to the `main` branch will update the link automatically.
+The GitHub Pages version remains available at https://adilsha-hue.github.io/dilawar-shaima-marriage-invitation/.
