@@ -1,4 +1,4 @@
-# Dilawar & Shaima marriage invitation
+# Dilawar & Shyma marriage invitation
 
 A static, responsive digital version of the supplied invitation. The olive page with heart and date is the **single front cover**; the white wedding card slides out from behind it. The green back cover is not part of the web experience.
 
@@ -10,6 +10,4 @@ Run `python -m http.server 8765` in this directory and open `http://localhost:87
 
 ## Live invitation
 
-Share **https://dilawar-shaima.pages.dev/**. Cloudflare Pages deploys this static site from the repository's `main` branch automatically; no build step is required. Google Fonts require an internet connection; serif fallbacks are included.
-
-The GitHub Pages version remains available at https://adilsha-hue.github.io/dilawar-shaima-marriage-invitation/.
+Share **https://dilawar-shyma.pages.dev/**. Cloudflare Pages deploys this static site from the repository's `main` branch automatically; no build step is required. Google Fonts require an internet connection; serif fallbacks are included.
