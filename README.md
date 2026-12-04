@@ -11,3 +11,5 @@ Run `python -m http.server 8765` in this directory and open `http://localhost:87
 ## Publish
 
 Upload `index.html`, `styles.css`, `script.js`, and `favicon.svg` to a GitHub repository and enable GitHub Pages for the repository root. No build step is required. Google Fonts require an internet connection; serif fallbacks are included.
+
+The public site is already published through GitHub Pages. Future changes pushed to the `main` branch will update the link automatically.
